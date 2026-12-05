@@ -467,3 +467,7 @@ Para qualquer questão relacionada com esta política, com o tratamento de dados
 ---
 
 **Fim do projeto — Política de Privacidade da ArcanaLogic, versão candidata 1.0.**
+
+## Privacidade no site
+
+A página arcanalogic.app lembra sua escolha de privacidade no navegador. Se você autorizar a análise, o Google Analytics 4 trata dados de navegação e interação. A Política de cookies descreve esse tratamento no site, diferente do tratamento no aplicativo móvel descrito aqui.

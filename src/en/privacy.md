@@ -467,3 +467,7 @@ For any enquiry about this policy, personal data processing or the exercise of r
 ---
 
 **End of draft — ArcanaLogic Privacy Policy, candidate version 1.0.**
+
+## Website privacy
+
+The arcanalogic.app landing page remembers your privacy choice in your browser. If you consent to analytics, it uses Google Analytics 4 to process browsing and interaction data. The Cookie policy describes website processing separately from the mobile app processing described here.

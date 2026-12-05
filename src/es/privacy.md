@@ -467,3 +467,7 @@ Para cualquier consulta relacionada con esta política, el tratamiento de datos 
 ---
 
 **Fin del borrador — Política de Privacidad de ArcanaLogic, versión candidata 1.0.**
+
+## Privacidad en el sitio web
+
+La landing arcanalogic.app recuerda tu decisión de privacidad en el navegador. Si autorizas la analítica, trata datos de navegación e interacciones mediante Google Analytics 4. La Política de cookies describe el tratamiento web, distinto del tratamiento en la aplicación móvil descrito en este documento.

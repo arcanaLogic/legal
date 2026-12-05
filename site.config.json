@@ -35,6 +35,10 @@
         "delete-account":
         {
             "status": "review"
+        },
+        "cookies": {
+            "status": "draft",
+            "requiredVariables": ["legalName", "professionalAddress", "legalContactEmail"]
         }
     },
     "accountDeletionVerified": false

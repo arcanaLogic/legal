@@ -467,3 +467,7 @@ Bei Fragen zu dieser Erklärung, zur Verarbeitung personenbezogener Daten oder z
 ---
 
 **Ende des Entwurfs — Datenschutzerklärung von ArcanaLogic, Versionsentwurf 1.0.**
+
+## Datenschutz auf der Website
+
+Die Landingpage arcanalogic.app speichert deine Datenschutzauswahl im Browser. Wenn du der Analyse zustimmst, verarbeitet Google Analytics 4 Nutzungs- und Interaktionsdaten. Die Cookie-Richtlinie beschreibt diese Verarbeitung auf der Website getrennt von der hier beschriebenen Verarbeitung in der mobilen App.

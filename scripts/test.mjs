@@ -50,7 +50,7 @@ try {
     assert(terms.includes(`id="${id}"`), `${lang}: missing historical anchor ${id}`);
    }
   }
-  for (const section of ['privacy', 'faq', 'contact', 'delete-account'].filter(code => sectionsFor(preview).includes(code))) {
+  for (const section of ['privacy', 'faq', 'contact', 'delete-account', 'cookies'].filter(code => sectionsFor(preview).includes(code))) {
    const source = fs.readFileSync(path.join(root, 'src', lang, `${section}.md`), 'utf8');
    const page = renderedPage(lang, section);
    for (const [, key] of source.matchAll(/\{\{(\w+Email)\}\}/g)) {
