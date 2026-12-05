@@ -467,3 +467,7 @@ Pour toute question portant sur cette politique, le traitement des données à c
 ---
 
 **Fin du projet — Politique de confidentialité d’ArcanaLogic, version candidate 1.0.**
+
+## Confidentialité sur le site web
+
+La page arcanalogic.app mémorise votre choix dans votre navigateur. Si vous acceptez la mesure d’audience, Google Analytics 4 traite des données de navigation et d’interaction. La Politique de cookies détaille ces traitements web, distincts des traitements de l’application mobile décrits ici.

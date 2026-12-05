@@ -105,6 +105,19 @@ export function markdown(source, options = {}) {
    if(level===2)toc.push({id,title: inline(title, {...options, emailLink: false})});
    return `<h${level} id="${id}">${inline(title, options)}</h${level}>`;
   }
+  if (lines[0].startsWith('|') && /^\|(?:\s*-{3,}\s*\|)+$/.test(lines[1] ?? '')) {
+   const cells = line => line.trim().slice(1, -1).split('|').map(cell => cell.trim());
+   const columns = cells(lines[0]);
+   const rows = lines.slice(2).map(line => {
+    if (!line.startsWith('|') || !line.endsWith('|')) throw Error('Invalid Markdown table row');
+    const values = cells(line);
+    if (values.length !== columns.length) throw Error('Inconsistent Markdown table columns');
+    return '<tr>' + values.map(value => '<td>' + inline(value, options) + '</td>').join('') + '</tr>';
+   });
+   const headers = columns.map(value => '<th scope="col">' + inline(value, options) + '</th>').join('');
+   return '<div class="table-scroll" tabindex="0"><table><thead><tr>' + headers
+    + '</tr></thead><tbody>' + rows.join('') + '</tbody></table></div>';
+  }
   if(block==='---')return '<hr>';
   // Plan names can introduce a list without a blank line.
   const listLabel = lines.length > 1 && /^\*\*[^*]+\*\*$/.test(lines[0]);

@@ -467,3 +467,7 @@ Per qualsiasi domanda relativa alla presente informativa, al trattamento dei dat
 ---
 
 **Fine della bozza — Informativa sulla privacy di ArcanaLogic, versione candidata 1.0.**
+
+## Privacy sul sito web
+
+La pagina arcanalogic.app memorizza la tua scelta nel browser. Se acconsenti all’analisi, Google Analytics 4 tratta dati di navigazione e interazione. L’Informativa sui cookie descrive il trattamento sul sito, distinto da quello nell’app mobile descritto qui.
